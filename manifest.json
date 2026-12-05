@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Twitch Wipe Swap",
+  "version": "0.5.2",
+  "description": "選んだワイプを拡大し、元の映像を小窓で見る。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_title": "ワイプを選択・入れ替え"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
